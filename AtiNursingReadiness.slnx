@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AtiNursing.ReadinessEngine.Tests/AtiNursing.ReadinessEngine.Tests.csproj" />
+  <Project Path="AtiNursing.ReadinessEngine/AtiNursing.ReadinessEngine.csproj" />
+</Solution>
